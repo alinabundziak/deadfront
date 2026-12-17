@@ -1,0 +1,370 @@
+fileFormatVersion: 2
+guid: 06a8751ed20e01b45bba33bceaf6d4af
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2137548346843906157
+    second: Archer_Blue_AttackUp_0
+  - first:
+      213: -2370914678388273409
+    second: Archer_Blue_AttackUp_1
+  - first:
+      213: 3734860714254096172
+    second: Archer_Blue_AttackUp_2
+  - first:
+      213: 986932429476548911
+    second: Archer_Blue_AttackUp_3
+  - first:
+      213: -5696511414569257351
+    second: Archer_Blue_AttackUp_4
+  - first:
+      213: 1350431825513241985
+    second: Archer_Blue_AttackUp_5
+  - first:
+      213: 4285888560925479869
+    second: Archer_Blue_AttackUp_6
+  - first:
+      213: 7242935299934750350
+    second: Archer_Blue_AttackUp_7
+  - first:
+      213: 1146224884855113770
+    second: Archer_Blue_AttackUp_8
+  - first:
+      213: -415654264931855074
+    second: Archer_Blue_AttackUp_9
+  - first:
+      213: 8758245709320105064
+    second: Archer_Blue_AttackUp_10
+  - first:
+      213: 6422031129089894359
+    second: Archer_Blue_AttackUp_11
+  - first:
+      213: -7127976079654635618
+    second: Archer_Blue_AttackUp_12
+  - first:
+      213: 108464282864733673
+    second: Archer_Blue_AttackUp_13
+  - first:
+      213: 8952106091584853155
+    second: Archer_Blue_AttackUp_14
+  - first:
+      213: 1309434280213507049
+    second: Archer_Blue_AttackUp_15
+  - first:
+      213: 7015560297349048794
+    second: Archer_Blue_AttackUp_16
+  - first:
+      213: 6128341588060824334
+    second: Archer_Blue_AttackUp_17
+  - first:
+      213: 7280561194250285681
+    second: Archer_Blue_AttackUp_18
+  - first:
+      213: -2127551775278733206
+    second: Archer_Blue_AttackUp_19
+  - first:
+      213: -3331546169440925764
+    second: Archer_Blue_AttackUp_20
+  - first:
+      213: 7351602363567470271
+    second: Archer_Blue_AttackUp_21
+  - first:
+      213: -8850943149540279158
+    second: Archer_Blue_AttackUp_22
+  - first:
+      213: 4751730283800731343
+    second: Archer_Blue_AttackUp_23
+  - first:
+      213: 8281514843016107850
+    second: Archer_Blue_AttackUp_24
+  - first:
+      213: 7993327905309880659
+    second: Archer_Blue_AttackUp_25
+  - first:
+      213: -627742198220817506
+    second: Archer_Blue_AttackUp_26
+  - first:
+      213: 6373297121079157620
+    second: Archer_Blue_AttackUp_27
+  - first:
+      213: 4798180558381878084
+    second: Archer_Blue_AttackUp_28
+  - first:
+      213: -99265922890148591
+    second: Archer_Blue_AttackUp_29
+  - first:
+      213: -8505461546769117183
+    second: Archer_Blue_AttackUp_30
+  - first:
+      213: -7327720854277136237
+    second: Archer_Blue_AttackUp_31
+  - first:
+      213: -5688738794523078632
+    second: Archer_Blue_AttackUp_32
+  - first:
+      213: 3069089427550595323
+    second: Archer_Blue_AttackUp_33
+  - first:
+      213: -4887322716476594596
+    second: Archer_Blue_AttackUp_34
+  - first:
+      213: 5859204141098810108
+    second: Archer_Blue_AttackUp_35
+  - first:
+      213: 7380060872417534862
+    second: Archer_Blue_AttackUp_36
+  - first:
+      213: -4437557001798840891
+    second: Archer_Blue_AttackUp_37
+  - first:
+      213: -394462254880687531
+    second: Archer_Blue_AttackUp_38
+  - first:
+      213: 6321714056182865053
+    second: Archer_Blue_AttackUp_39
+  - first:
+      213: -5240248605364331131
+    second: Archer_Blue_AttackUp_40
+  - first:
+      213: 3071248344780752220
+    second: Archer_Blue_AttackUp_41
+  - first:
+      213: -1536330500797032261
+    second: Archer_Blue_AttackUp_42
+  - first:
+      213: 7780389866186471877
+    second: Archer_Blue_AttackUp_43
+  - first:
+      213: -2051985192786237195
+    second: Archer_Blue_AttackUp_44
+  - first:
+      213: 9175080690071014023
+    second: Archer_Blue_AttackUp_45
+  - first:
+      213: -6083845849549351001
+    second: Archer_Blue_AttackUp_46
+  - first:
+      213: 4286603869258103828
+    second: Archer_Blue_AttackUp_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Archer_Blue_AttackDown_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f35209a17e552e0800000000000000
+      internalID: -2137548346843906157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_Blue_AttackDown_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe48e169a1d81fd0800000000000000
+      internalID: -2370914678388273409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_Blue_AttackDown_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c275dae0804e4d330800000000000000
+      internalID: 3734860714254096172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_Blue_AttackDown_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f21534cc0d942bd00800000000000000
+      internalID: 986932429476548911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 88d932c7709a3fb4585e0100af40aea8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":543.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Archer_Blue_AttackDown_0: -2137548346843906157
+      Archer_Blue_AttackDown_1: -2370914678388273409
+      Archer_Blue_AttackDown_2: 3734860714254096172
+      Archer_Blue_AttackDown_3: 986932429476548911
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

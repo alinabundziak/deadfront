@@ -1,0 +1,328 @@
+fileFormatVersion: 2
+guid: 913e095b23140c9438bfdc13a01e82f6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3095795662857864362
+    second: Golem_Blue_WalkUp_0
+  - first:
+      213: -4592788236621280474
+    second: Golem_Blue_WalkUp_1
+  - first:
+      213: 8517288757943637288
+    second: Golem_Blue_WalkUp_2
+  - first:
+      213: 4221196249490712232
+    second: Golem_Blue_WalkUp_3
+  - first:
+      213: -4527023676618820466
+    second: Golem_Blue_WalkUp_4
+  - first:
+      213: 4310199307856346791
+    second: Golem_Blue_WalkUp_5
+  - first:
+      213: 5376503727606623979
+    second: Golem_Blue_WalkUp_6
+  - first:
+      213: -3290312940843816834
+    second: Golem_Blue_WalkUp_7
+  - first:
+      213: -8724356734375682161
+    second: Golem_Blue_WalkUp_8
+  - first:
+      213: -3758536049156291507
+    second: Golem_Blue_WalkUp_9
+  - first:
+      213: -2432138826161911914
+    second: Golem_Blue_WalkUp_10
+  - first:
+      213: 1426371137068743608
+    second: Golem_Blue_WalkUp_11
+  - first:
+      213: -45509118554978389
+    second: Golem_Blue_WalkUp_12
+  - first:
+      213: 3396999380735547732
+    second: Golem_Blue_WalkUp_13
+  - first:
+      213: -4839966419964378317
+    second: Golem_Blue_WalkUp_14
+  - first:
+      213: -6957232323781677561
+    second: Golem_Blue_WalkUp_15
+  - first:
+      213: 3374579946697048819
+    second: Golem_Blue_WalkUp_16
+  - first:
+      213: -2741947192217458702
+    second: Golem_Blue_WalkUp_17
+  - first:
+      213: 7070842591809132264
+    second: Golem_Blue_WalkUp_18
+  - first:
+      213: -5218170028234776532
+    second: Golem_Blue_WalkUp_19
+  - first:
+      213: 7579694574802261849
+    second: Golem_Blue_WalkUp_20
+  - first:
+      213: 3979776894196652004
+    second: Golem_Blue_WalkUp_21
+  - first:
+      213: 1182156537518394846
+    second: Golem_Blue_WalkUp_22
+  - first:
+      213: 4746761242398819344
+    second: Golem_Blue_WalkUp_23
+  - first:
+      213: 3670287107366569586
+    second: Golem_Blue_WalkUp_24
+  - first:
+      213: 7983225572017539194
+    second: Golem_Blue_WalkUp_25
+  - first:
+      213: 8190498710563883809
+    second: Golem_Blue_WalkUp_26
+  - first:
+      213: -2384386459764792664
+    second: Golem_Blue_WalkUp_27
+  - first:
+      213: 2424915126880377313
+    second: Golem_Blue_WalkUp_28
+  - first:
+      213: 1754443429056397017
+    second: Golem_Blue_WalkUp_29
+  - first:
+      213: 8331802253839058824
+    second: Golem_Blue_WalkUp_30
+  - first:
+      213: -2146922356307419780
+    second: Golem_Blue_WalkUp_31
+  - first:
+      213: -8167226588079601577
+    second: Golem_Blue_WalkUp_32
+  - first:
+      213: -8950479134181756004
+    second: Golem_Blue_WalkUp_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Golem_Blue_WalkUp_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa486ddc0c976fa20800000000000000
+      internalID: 3095795662857864362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Blue_WalkUp_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b8893be632340c0800000000000000
+      internalID: -4592788236621280474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Blue_WalkUp_2
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82598a2bffc733670800000000000000
+      internalID: 8517288757943637288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golem_Blue_WalkUp_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6ea12cf93b49a30800000000000000
+      internalID: 4221196249490712232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 4dce89e71ab423944b5cb88568fcd627
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":543.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Golem_Blue_WalkUp_0: 3095795662857864362
+      Golem_Blue_WalkUp_1: -4592788236621280474
+      Golem_Blue_WalkUp_2: 8517288757943637288
+      Golem_Blue_WalkUp_3: 4221196249490712232
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

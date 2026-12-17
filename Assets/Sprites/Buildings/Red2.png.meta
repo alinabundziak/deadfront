@@ -1,0 +1,1978 @@
+fileFormatVersion: 2
+guid: 087458e9ea4abc748b0cb22cd90bc9c9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6075554297309627831
+    second: Red2_0
+  - first:
+      213: 381580737908589364
+    second: Red2_1
+  - first:
+      213: 2946328766690639015
+    second: Red2_2
+  - first:
+      213: -8836929754036464257
+    second: Red2_3
+  - first:
+      213: -6722744006229694380
+    second: Red2_4
+  - first:
+      213: -3810905724638483479
+    second: Red2_5
+  - first:
+      213: 4661989437283835809
+    second: Red2_6
+  - first:
+      213: 3877123436338390076
+    second: Red2_7
+  - first:
+      213: -1724461231234424748
+    second: Red2_8
+  - first:
+      213: 3583794996770347871
+    second: Red2_9
+  - first:
+      213: 794508104738065054
+    second: Red2_10
+  - first:
+      213: 5897839478067285225
+    second: Red2_11
+  - first:
+      213: -75183753606755933
+    second: Red2_12
+  - first:
+      213: 4173300271931301658
+    second: Red2_13
+  - first:
+      213: -7437355361871136815
+    second: Red2_14
+  - first:
+      213: -2392274789728947822
+    second: Red2_15
+  - first:
+      213: 8440118668270893044
+    second: Red2_16
+  - first:
+      213: 8979782561339376293
+    second: Red2_17
+  - first:
+      213: 1519738359398349090
+    second: Red2_18
+  - first:
+      213: -6265875236078629610
+    second: Red2_19
+  - first:
+      213: -6054676743823664519
+    second: Red2_20
+  - first:
+      213: -6759686423783692729
+    second: Red2_21
+  - first:
+      213: -3428093600056655854
+    second: Red2_22
+  - first:
+      213: 2135660525106736705
+    second: Red2_23
+  - first:
+      213: 427952842823168486
+    second: Red2_24
+  - first:
+      213: -5852143628201326837
+    second: Red2_25
+  - first:
+      213: -222086611734254024
+    second: Red2_26
+  - first:
+      213: -5336515529673712376
+    second: Red2_27
+  - first:
+      213: -6552939138147753857
+    second: Red2_28
+  - first:
+      213: -490198706903593261
+    second: Red2_29
+  - first:
+      213: -4404586723091919152
+    second: Red2_30
+  - first:
+      213: 2072602487510538798
+    second: Red2_31
+  - first:
+      213: -3129066166008940969
+    second: Red2_32
+  - first:
+      213: -6909809338329438006
+    second: Red2_33
+  - first:
+      213: 6028004382539844719
+    second: Red2_34
+  - first:
+      213: -2510799558874480668
+    second: Red2_35
+  - first:
+      213: -27712532968711160
+    second: Red2_36
+  - first:
+      213: 6669065891002610105
+    second: Red2_37
+  - first:
+      213: -1419367266597440125
+    second: Red2_38
+  - first:
+      213: -2269079855499856106
+    second: Red2_39
+  - first:
+      213: 708402531489542240
+    second: Red2_40
+  - first:
+      213: -6944090420055877167
+    second: Red2_41
+  - first:
+      213: 8696658502655668164
+    second: Red2_42
+  - first:
+      213: -2746667289439662419
+    second: Red2_43
+  - first:
+      213: -8847228089321803174
+    second: Red2_44
+  - first:
+      213: -1587303255413408878
+    second: Red2_45
+  - first:
+      213: 3573579774886247090
+    second: Red2_46
+  - first:
+      213: -4720882824424552769
+    second: Red2_47
+  - first:
+      213: -8167272183632198286
+    second: Red2_48
+  - first:
+      213: 8333886739734765259
+    second: Red2_49
+  - first:
+      213: 6218761039079737379
+    second: Red2_50
+  - first:
+      213: -6816304629467260790
+    second: Red2_51
+  - first:
+      213: 2440503599809021940
+    second: Red2_52
+  - first:
+      213: 7265786094034611242
+    second: Red2_53
+  - first:
+      213: 5200190584636144600
+    second: Red2_54
+  - first:
+      213: 9140865129334177173
+    second: Red2_55
+  - first:
+      213: 6006225281806858258
+    second: Red2_56
+  - first:
+      213: 829901398105790905
+    second: Red2_57
+  - first:
+      213: -8757715126037396482
+    second: Red2_58
+  - first:
+      213: -2577693098484508294
+    second: Red2_59
+  - first:
+      213: -2620421314946265515
+    second: Red2_60
+  - first:
+      213: -531478433959728973
+    second: Red2_61
+  - first:
+      213: 105835287292940736
+    second: Red2_62
+  - first:
+      213: -6016174594992887014
+    second: Red2_63
+  - first:
+      213: -6824059583206880460
+    second: Red2_64
+  - first:
+      213: -8354351555026807379
+    second: Red2_65
+  - first:
+      213: 29332911181680430
+    second: Red2_66
+  - first:
+      213: 653240221756831198
+    second: Red2_67
+  - first:
+      213: -3107373853094603687
+    second: Red2_68
+  - first:
+      213: -4813732532969130856
+    second: Red2_69
+  - first:
+      213: -2130380497225535761
+    second: Red2_70
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Red2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1252
+        height: 1254
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94af2476e8b4faba0800000000000000
+      internalID: -6075554297309627831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_1
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1229
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4334c20d8a5ab4500800000000000000
+      internalID: 381580737908589364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_2
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 1227
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac3c1a276673e820800000000000000
+      internalID: 2946328766690639015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_3
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1189
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f759391753bec5580800000000000000
+      internalID: -8836929754036464257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_4
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 1208
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 458eac8e1f304b2a0800000000000000
+      internalID: -6722744006229694380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_5
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1207
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ebab6a3f61fc1bc0800000000000000
+      internalID: -3810905724638483479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_6
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 1192
+        width: 26
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1af1de361b6b2b040800000000000000
+      internalID: 4661989437283835809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_7
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 1205
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34aa45393f4ec530800000000000000
+      internalID: 3877123436338390076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_8
+      rect:
+        serializedVersion: 2
+        x: 338
+        y: 1181
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 450e65395ab7118e0800000000000000
+      internalID: -1724461231234424748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_9
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 1181
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b9152df823cb130800000000000000
+      internalID: 3583794996770347871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_10
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1179
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ac41a69e8a60b00800000000000000
+      internalID: 794508104738065054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_11
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 1177
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ecc978d1c559d150800000000000000
+      internalID: 5897839478067285225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_12
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 996
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9836146c4e4fef0800000000000000
+      internalID: -75183753606755933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_13
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 939
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f91897c7a8ae930800000000000000
+      internalID: 4173300271931301658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 847
+        width: 5
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d7f25304b439c890800000000000000
+      internalID: -7437355361871136815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_15
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 781
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2917519e0ceecced0800000000000000
+      internalID: -2392274789728947822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_16
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 755
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7fd6c0633512570800000000000000
+      internalID: 8440118668270893044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_17
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 698
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a281e0a9a89e9c70800000000000000
+      internalID: 8979782561339376293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_18
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 637
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22939776cf1371510800000000000000
+      internalID: 1519738359398349090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_19
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 467
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dcd9abba32b09a0800000000000000
+      internalID: -6265875236078629610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_20
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 401
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a529e949779fba0800000000000000
+      internalID: -6054676743823664519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_21
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 113
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 746a75d0305c032a0800000000000000
+      internalID: -6759686423783692729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_22
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 88
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21045d79807fc60d0800000000000000
+      internalID: -3428093600056655854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_23
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 69
+        width: 41
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14eafcfaee363ad10800000000000000
+      internalID: 2135660525106736705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_24
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 124
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1f719d7d460f500800000000000000
+      internalID: 427952842823168486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_25
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 119
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b078e7a406209cea0800000000000000
+      internalID: -5852143628201326837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_26
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 110
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83ea53e376dfaecf0800000000000000
+      internalID: -222086611734254024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_27
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 79
+        width: 32
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d517b5663e0f5b0800000000000000
+      internalID: -5336515529673712376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_28
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 85
+        width: 16
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70e2f3a2984f05a0800000000000000
+      internalID: -6552939138147753857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_29
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 87
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dec7ad8fd67239f0800000000000000
+      internalID: -490198706903593261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_30
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 95
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0de44bb36b3cfd2c0800000000000000
+      internalID: -4404586723091919152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_31
+      rect:
+        serializedVersion: 2
+        x: 715
+        y: 81
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a18a43bfc53cc10800000000000000
+      internalID: 2072602487510538798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_32
+      rect:
+        serializedVersion: 2
+        x: 764
+        y: 78
+        width: 11
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756f75886e25394d0800000000000000
+      internalID: -3129066166008940969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_33
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 77
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8623b340d6b10a0800000000000000
+      internalID: -6909809338329438006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_34
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 87
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6c09c55c06c7a350800000000000000
+      internalID: 6028004382539844719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_35
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 92
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ef341f9a19d72dd0800000000000000
+      internalID: -2510799558874480668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_36
+      rect:
+        serializedVersion: 2
+        x: 979
+        y: 93
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80cd29c199b8d9ff0800000000000000
+      internalID: -27712532968711160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_37
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 87
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b172e8f7184d8c50800000000000000
+      internalID: 6669065891002610105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_38
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 89
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38574acbdf46d4ce0800000000000000
+      internalID: -1419367266597440125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_39
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 85
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 617bfedb4eb9280e0800000000000000
+      internalID: -2269079855499856106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_40
+      rect:
+        serializedVersion: 2
+        x: 973
+        y: 79
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060fb6f5950c4d900800000000000000
+      internalID: 708402531489542240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_41
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 85
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d95068ed82a1af90800000000000000
+      internalID: -6944090420055877167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_42
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 49
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cfebafc4dcb0b870800000000000000
+      internalID: 8696658502655668164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_43
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 75
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae83c817a0e1e9d0800000000000000
+      internalID: -2746667289439662419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_44
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 66
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52bd196de4583580800000000000000
+      internalID: -8847228089321803174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_45
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 65
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b334e5914c8f9e0800000000000000
+      internalID: -1587303255413408878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_46
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 45
+        width: 41
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba7d922fd7e79130800000000000000
+      internalID: 3573579774886247090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_47
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 47
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb68eef551e0c7eb0800000000000000
+      internalID: -4720882824424552769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_48
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 48
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2758ca6983508ae80800000000000000
+      internalID: -8167272183632198286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_49
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 39
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce9a30c5d9e7a370800000000000000
+      internalID: 8333886739734765259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_50
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 58
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3280365773a7d4650800000000000000
+      internalID: 6218761039079737379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_51
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 52
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a88d0c7cd0f9761a0800000000000000
+      internalID: -6816304629467260790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_52
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 26
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7cdabf7196ed120800000000000000
+      internalID: 2440503599809021940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_53
+      rect:
+        serializedVersion: 2
+        x: 976
+        y: 45
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2ce7ece4f145d460800000000000000
+      internalID: 7265786094034611242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_54
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 53
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8db7191f8c9ca2840800000000000000
+      internalID: 5200190584636144600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_55
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 61
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59df7bd9760eade70800000000000000
+      internalID: 9140865129334177173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_56
+      rect:
+        serializedVersion: 2
+        x: 219
+        y: 47
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218711b42166a5350800000000000000
+      internalID: 6006225281806858258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_57
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 37
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b912b0bce6648b00800000000000000
+      internalID: 829901398105790905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_58
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 47
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef3c9744e78567680800000000000000
+      internalID: -8757715126037396482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_59
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 15
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79dadcb8c13a3cd0800000000000000
+      internalID: -2577693098484508294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_60
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 46
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55e04c892b462abd0800000000000000
+      internalID: -2620421314946265515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_61
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 15
+        width: 42
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b8ac022e2fcf98f0800000000000000
+      internalID: -531478433959728973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_62
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 31
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c11ccf02a0087100800000000000000
+      internalID: 105835287292940736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_63
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 31
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b28b6b411428ca0800000000000000
+      internalID: -6016174594992887014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_64
+      rect:
+        serializedVersion: 2
+        x: 736
+        y: 23
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b8ad8e6f11c41a0800000000000000
+      internalID: -6824059583206880460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_65
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 29
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da515e126816f0c80800000000000000
+      internalID: -8354351555026807379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_66
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 6
+        width: 42
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f46379026386000800000000000000
+      internalID: 29332911181680430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_67
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 14
+        width: 27
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed530da4586c01900800000000000000
+      internalID: 653240221756831198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_68
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 18
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95495f5b1f360e4d0800000000000000
+      internalID: -3107373853094603687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_69
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 13
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89432a8f3cf223db0800000000000000
+      internalID: -4813732532969130856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Red2_70
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 0
+        width: 49
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feea37a993e5f62e0800000000000000
+      internalID: -2130380497225535761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Red2_0: -6075554297309627831
+      Red2_1: 381580737908589364
+      Red2_10: 794508104738065054
+      Red2_11: 5897839478067285225
+      Red2_12: -75183753606755933
+      Red2_13: 4173300271931301658
+      Red2_14: -7437355361871136815
+      Red2_15: -2392274789728947822
+      Red2_16: 8440118668270893044
+      Red2_17: 8979782561339376293
+      Red2_18: 1519738359398349090
+      Red2_19: -6265875236078629610
+      Red2_2: 2946328766690639015
+      Red2_20: -6054676743823664519
+      Red2_21: -6759686423783692729
+      Red2_22: -3428093600056655854
+      Red2_23: 2135660525106736705
+      Red2_24: 427952842823168486
+      Red2_25: -5852143628201326837
+      Red2_26: -222086611734254024
+      Red2_27: -5336515529673712376
+      Red2_28: -6552939138147753857
+      Red2_29: -490198706903593261
+      Red2_3: -8836929754036464257
+      Red2_30: -4404586723091919152
+      Red2_31: 2072602487510538798
+      Red2_32: -3129066166008940969
+      Red2_33: -6909809338329438006
+      Red2_34: 6028004382539844719
+      Red2_35: -2510799558874480668
+      Red2_36: -27712532968711160
+      Red2_37: 6669065891002610105
+      Red2_38: -1419367266597440125
+      Red2_39: -2269079855499856106
+      Red2_4: -6722744006229694380
+      Red2_40: 708402531489542240
+      Red2_41: -6944090420055877167
+      Red2_42: 8696658502655668164
+      Red2_43: -2746667289439662419
+      Red2_44: -8847228089321803174
+      Red2_45: -1587303255413408878
+      Red2_46: 3573579774886247090
+      Red2_47: -4720882824424552769
+      Red2_48: -8167272183632198286
+      Red2_49: 8333886739734765259
+      Red2_5: -3810905724638483479
+      Red2_50: 6218761039079737379
+      Red2_51: -6816304629467260790
+      Red2_52: 2440503599809021940
+      Red2_53: 7265786094034611242
+      Red2_54: 5200190584636144600
+      Red2_55: 9140865129334177173
+      Red2_56: 6006225281806858258
+      Red2_57: 829901398105790905
+      Red2_58: -8757715126037396482
+      Red2_59: -2577693098484508294
+      Red2_6: 4661989437283835809
+      Red2_60: -2620421314946265515
+      Red2_61: -531478433959728973
+      Red2_62: 105835287292940736
+      Red2_63: -6016174594992887014
+      Red2_64: -6824059583206880460
+      Red2_65: -8354351555026807379
+      Red2_66: 29332911181680430
+      Red2_67: 653240221756831198
+      Red2_68: -3107373853094603687
+      Red2_69: -4813732532969130856
+      Red2_7: 3877123436338390076
+      Red2_70: -2130380497225535761
+      Red2_8: -1724461231234424748
+      Red2_9: 3583794996770347871
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

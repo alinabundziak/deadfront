@@ -1,0 +1,1042 @@
+fileFormatVersion: 2
+guid: b25a67f7d9065524b9eada34a904280e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7269551510558187085
+    second: Blue3_0
+  - first:
+      213: -3887726282747600184
+    second: Blue3_1
+  - first:
+      213: 493375317077329496
+    second: Blue3_2
+  - first:
+      213: -3314621470955403840
+    second: Blue3_3
+  - first:
+      213: -6826313844256889742
+    second: Blue3_4
+  - first:
+      213: 5897041416070743128
+    second: Blue3_5
+  - first:
+      213: -6107201377617333045
+    second: Blue3_6
+  - first:
+      213: -5450621015467543336
+    second: Blue3_7
+  - first:
+      213: -8865490087742343555
+    second: Blue3_8
+  - first:
+      213: -4954718296175543474
+    second: Blue3_9
+  - first:
+      213: -2630168130333494834
+    second: Blue3_10
+  - first:
+      213: 2668145178116711663
+    second: Blue3_11
+  - first:
+      213: -7082356846453853916
+    second: Blue3_12
+  - first:
+      213: -6587551900305828991
+    second: Blue3_13
+  - first:
+      213: 8059435452336910451
+    second: Blue3_14
+  - first:
+      213: -3516341253105659700
+    second: Blue3_15
+  - first:
+      213: -8903950036187007570
+    second: Blue3_16
+  - first:
+      213: 5830899135676875506
+    second: Blue3_17
+  - first:
+      213: -6386955253664454042
+    second: Blue3_18
+  - first:
+      213: -5857972262421039896
+    second: Blue3_19
+  - first:
+      213: 6542254732799601590
+    second: Blue3_20
+  - first:
+      213: 6610722894963206861
+    second: Blue3_21
+  - first:
+      213: 5391995649133040899
+    second: Blue3_22
+  - first:
+      213: -2137610826502889355
+    second: Blue3_23
+  - first:
+      213: 1097393334424253520
+    second: Blue3_24
+  - first:
+      213: -4395350235669596037
+    second: Blue3_25
+  - first:
+      213: -8210066663891905976
+    second: Blue3_26
+  - first:
+      213: 300877835247310874
+    second: Blue3_27
+  - first:
+      213: -4403269243863724083
+    second: Blue3_28
+  - first:
+      213: 7725633913444406356
+    second: Blue3_29
+  - first:
+      213: -2615740787289575831
+    second: Blue3_30
+  - first:
+      213: -2999747130873095511
+    second: Blue3_31
+  - first:
+      213: -2000528827824291345
+    second: Blue3_32
+  - first:
+      213: -811848990470505854
+    second: Blue3_33
+  - first:
+      213: 4940131945476042342
+    second: Blue3_34
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blue3_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1241
+        height: 1238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b166c8ba6d5d1b90800000000000000
+      internalID: -7269551510558187085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_1
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 1157
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c221ec3b850c0ac0800000000000000
+      internalID: -3887726282747600184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_2
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 1148
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8560753ac32d8d600800000000000000
+      internalID: 493375317077329496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 787
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c502d275591002d0800000000000000
+      internalID: -3314621470955403840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_4
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 214
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 274acbbd9bf0441a0800000000000000
+      internalID: -6826313844256889742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_5
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 179
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 854c9ae8cef76d150800000000000000
+      internalID: 5897041416070743128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_6
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 175
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4b75354bcde3ba0800000000000000
+      internalID: -6107201377617333045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_7
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 176
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d437c7a0118b54b0800000000000000
+      internalID: -5450621015467543336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_8
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 182
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d76fe509cb377f480800000000000000
+      internalID: -8865490087742343555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_9
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 154
+        width: 27
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4bf35af5fd4d3bb0800000000000000
+      internalID: -4954718296175543474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_10
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 175
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec13beb4504cf7bd0800000000000000
+      internalID: -2630168130333494834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_11
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 178
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe461de27e7270520800000000000000
+      internalID: 2668145178116711663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_12
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 159
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 421ff8ad8f966bd90800000000000000
+      internalID: -7082356846453853916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_13
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 162
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18352d2f2705494a0800000000000000
+      internalID: -6587551900305828991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_14
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 160
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3703bbad7ddd8df60800000000000000
+      internalID: 8059435452336910451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_15
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 150
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0d59bb242733fc0800000000000000
+      internalID: -3516341253105659700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_16
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 144
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea53f330e90de6480800000000000000
+      internalID: -8903950036187007570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_17
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 150
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f20727ded38be050800000000000000
+      internalID: 5830899135676875506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_18
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 127
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ae30d490afc57a0800000000000000
+      internalID: -6386955253664454042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_19
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 132
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e47d42a34d44bea0800000000000000
+      internalID: -5857972262421039896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_20
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 131
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb63a26402caca50800000000000000
+      internalID: 6542254732799601590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_21
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 115
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcae2d6a2710ebb50800000000000000
+      internalID: 6610722894963206861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_22
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 111
+        width: 7
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 305d601997734da40800000000000000
+      internalID: 5391995649133040899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_23
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 111
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5702442674ea552e0800000000000000
+      internalID: -2137610826502889355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_24
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 111
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0543d356c69ba3f00800000000000000
+      internalID: 1097393334424253520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_25
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 89
+        width: 7
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78fb7b8f349003c0800000000000000
+      internalID: -4395350235669596037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_26
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 107
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84252743edbff0e80800000000000000
+      internalID: -8210066663891905976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_27
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 91
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1854ba0cceec2400800000000000000
+      internalID: 300877835247310874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_28
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 90
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf8915c3f174e2c0800000000000000
+      internalID: -4403269243863724083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_29
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 83
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4549093bc17f63b60800000000000000
+      internalID: 7725633913444406356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_30
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 90
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96eaa1ddc9503bbd0800000000000000
+      internalID: -2615740787289575831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_31
+      rect:
+        serializedVersion: 2
+        x: 729
+        y: 79
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aadf48b0e1ce56d0800000000000000
+      internalID: -2999747130873095511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_32
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 87
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe1ca9e51a1bc34e0800000000000000
+      internalID: -2000528827824291345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_33
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 63
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28afebff4abbbb4f0800000000000000
+      internalID: -811848990470505854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue3_34
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 73
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ea8a994dfde8440800000000000000
+      internalID: 4940131945476042342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Blue3_0: -7269551510558187085
+      Blue3_1: -3887726282747600184
+      Blue3_10: -2630168130333494834
+      Blue3_11: 2668145178116711663
+      Blue3_12: -7082356846453853916
+      Blue3_13: -6587551900305828991
+      Blue3_14: 8059435452336910451
+      Blue3_15: -3516341253105659700
+      Blue3_16: -8903950036187007570
+      Blue3_17: 5830899135676875506
+      Blue3_18: -6386955253664454042
+      Blue3_19: -5857972262421039896
+      Blue3_2: 493375317077329496
+      Blue3_20: 6542254732799601590
+      Blue3_21: 6610722894963206861
+      Blue3_22: 5391995649133040899
+      Blue3_23: -2137610826502889355
+      Blue3_24: 1097393334424253520
+      Blue3_25: -4395350235669596037
+      Blue3_26: -8210066663891905976
+      Blue3_27: 300877835247310874
+      Blue3_28: -4403269243863724083
+      Blue3_29: 7725633913444406356
+      Blue3_3: -3314621470955403840
+      Blue3_30: -2615740787289575831
+      Blue3_31: -2999747130873095511
+      Blue3_32: -2000528827824291345
+      Blue3_33: -811848990470505854
+      Blue3_34: 4940131945476042342
+      Blue3_4: -6826313844256889742
+      Blue3_5: 5897041416070743128
+      Blue3_6: -6107201377617333045
+      Blue3_7: -5450621015467543336
+      Blue3_8: -8865490087742343555
+      Blue3_9: -4954718296175543474
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

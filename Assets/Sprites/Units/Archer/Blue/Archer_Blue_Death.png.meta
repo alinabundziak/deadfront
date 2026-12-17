@@ -1,0 +1,343 @@
+fileFormatVersion: 2
+guid: 7e3c391b42ff97c49a4b9d53b263f50e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -980420424969519501
+    second: Archer_Blue_Death_0
+  - first:
+      213: -4345290769487764584
+    second: Archer_Blue_Death_1
+  - first:
+      213: 709530909094130566
+    second: Archer_Blue_Death_2
+  - first:
+      213: -5354080564910644812
+    second: Archer_Blue_Death_3
+  - first:
+      213: 7268306697109486962
+    second: Archer_Blue_Death_4
+  - first:
+      213: -6278148995267010862
+    second: Archer_Blue_Death_5
+  - first:
+      213: -7839496511070084105
+    second: Archer_Blue_Death_6
+  - first:
+      213: -1201330507110084058
+    second: Archer_Blue_Death_7
+  - first:
+      213: 5368534387141534339
+    second: Archer_Blue_Death_8
+  - first:
+      213: -3416359786131204656
+    second: Archer_Blue_Death_9
+  - first:
+      213: -2220987314579661465
+    second: Archer_Blue_Death_10
+  - first:
+      213: 4106375557747830289
+    second: Archer_Blue_Death_11
+  - first:
+      213: -3757674542785895544
+    second: Archer_Blue_Death_12
+  - first:
+      213: 3639518722345154911
+    second: Archer_Blue_Death_13
+  - first:
+      213: -6678180250586727856
+    second: Archer_Blue_Death_14
+  - first:
+      213: 8157854648839554499
+    second: Archer_Blue_Death_15
+  - first:
+      213: -7509112715257705486
+    second: Archer_Blue_Death_16
+  - first:
+      213: -6673933116201593539
+    second: Archer_Blue_Death_17
+  - first:
+      213: 8274866083277356467
+    second: Archer_Blue_Death_18
+  - first:
+      213: 498994554054372666
+    second: Archer_Blue_Death_19
+  - first:
+      213: 651110152943575615
+    second: Archer_Blue_Death_20
+  - first:
+      213: -5451849376538378768
+    second: Archer_Blue_Death_21
+  - first:
+      213: -5214701547506381695
+    second: Archer_Blue_Death_22
+  - first:
+      213: -6449146076443613324
+    second: Archer_Blue_Death_23
+  - first:
+      213: -7611885162037065731
+    second: Archer_Blue_Death_24
+  - first:
+      213: 8745371245123022339
+    second: Archer_Blue_Death_25
+  - first:
+      213: 8050284464999923766
+    second: Archer_Blue_Death_26
+  - first:
+      213: 6238529465287343329
+    second: Archer_Blue_Death_27
+  - first:
+      213: 3339619196279939829
+    second: Archer_Blue_Death_28
+  - first:
+      213: 6004016097344333070
+    second: Archer_Blue_Death_29
+  - first:
+      213: 1872685509057876157
+    second: Archer_Blue_Death_30
+  - first:
+      213: 9126988413194041095
+    second: Archer_Blue_Death_31
+  - first:
+      213: 1147151731863004008
+    second: Archer_Blue_Death_32
+  - first:
+      213: 5882684670488257163
+    second: Archer_Blue_Death_33
+  - first:
+      213: 8407470226943361734
+    second: Archer_Blue_Death_34
+  - first:
+      213: 8385702941636999006
+    second: Archer_Blue_Death_35
+  - first:
+      213: -116946042002474386
+    second: Archer_Blue_Death_36
+  - first:
+      213: -9158354129489132624
+    second: Archer_Blue_Death_37
+  - first:
+      213: 7178226766493310554
+    second: Archer_Blue_Death_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Archer_Blue_Death_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e772761d8d462f0800000000000000
+      internalID: -980420424969519501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_Blue_Death_1
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 893e5e6411d62b3c0800000000000000
+      internalID: -4345290769487764584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_Blue_Death_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68337b14a92c8d900800000000000000
+      internalID: 709530909094130566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Archer_Blue_Death_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b1ada5e71c72b5b0800000000000000
+      internalID: -5354080564910644812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0be16deb2f7690344b1d4d1d336b5d81
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":543.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Archer_Blue_Death_0: -980420424969519501
+      Archer_Blue_Death_1: -4345290769487764584
+      Archer_Blue_Death_2: 709530909094130566
+      Archer_Blue_Death_3: -5354080564910644812
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

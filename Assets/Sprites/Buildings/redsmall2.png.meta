@@ -1,0 +1,912 @@
+fileFormatVersion: 2
+guid: 036cc504a80483a4b8ab4be89e6a6008
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8063913091058459390
+    second: redsmall2_0
+  - first:
+      213: -1667565038408143608
+    second: redsmall2_1
+  - first:
+      213: 3426620773367485390
+    second: redsmall2_2
+  - first:
+      213: 6693214725324692842
+    second: redsmall2_3
+  - first:
+      213: 8761021502049945847
+    second: redsmall2_4
+  - first:
+      213: 5852166696017980900
+    second: redsmall2_5
+  - first:
+      213: -4970631103075733697
+    second: redsmall2_6
+  - first:
+      213: 8638113034657232609
+    second: redsmall2_7
+  - first:
+      213: -315860834554682852
+    second: redsmall2_8
+  - first:
+      213: -3498243442363896076
+    second: redsmall2_9
+  - first:
+      213: -1657953021145311342
+    second: redsmall2_10
+  - first:
+      213: -379589128690224814
+    second: redsmall2_11
+  - first:
+      213: -3835699428995135423
+    second: redsmall2_12
+  - first:
+      213: -5126704635333977619
+    second: redsmall2_13
+  - first:
+      213: 4717509863732710678
+    second: redsmall2_14
+  - first:
+      213: 5513181343180980153
+    second: redsmall2_15
+  - first:
+      213: 7573536939219451917
+    second: redsmall2_16
+  - first:
+      213: -4268639376492659296
+    second: redsmall2_17
+  - first:
+      213: 5409606040721768777
+    second: redsmall2_18
+  - first:
+      213: -3663100008907561865
+    second: redsmall2_19
+  - first:
+      213: 5649975898588526337
+    second: redsmall2_20
+  - first:
+      213: -5382252265774567435
+    second: redsmall2_21
+  - first:
+      213: -5078165125808130723
+    second: redsmall2_22
+  - first:
+      213: -2770973063624247766
+    second: redsmall2_23
+  - first:
+      213: -5228034201529376675
+    second: redsmall2_24
+  - first:
+      213: -3721605468690728434
+    second: redsmall2_25
+  - first:
+      213: 5219495387754208017
+    second: redsmall2_26
+  - first:
+      213: -6981766608328199903
+    second: redsmall2_27
+  - first:
+      213: -1576916367485245101
+    second: redsmall2_28
+  - first:
+      213: -7975032690155644880
+    second: redsmall2_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: redsmall2_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1139
+        height: 1350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20d96d3a4c9371090800000000000000
+      internalID: -8063913091058459390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_1
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1153
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d62d5ce6e9bd8e0800000000000000
+      internalID: -1667565038408143608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_2
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 1113
+        width: 28
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec31b88307dcd8f20800000000000000
+      internalID: 3426620773367485390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_3
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 1129
+        width: 68
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d546c945313ec50800000000000000
+      internalID: 6693214725324692842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_4
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 1101
+        width: 34
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f80f3363a6659970800000000000000
+      internalID: 8761021502049945847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_5
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 1080
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ede58a9a92173150800000000000000
+      internalID: 5852166696017980900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_6
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 896
+        width: 80
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3fa9a7e855c40bb0800000000000000
+      internalID: -4970631103075733697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_7
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 1027
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e67a60d90eb0e770800000000000000
+      internalID: 8638113034657232609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_8
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 832
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c12e8e59e36dd9bf0800000000000000
+      internalID: -315860834554682852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_9
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 833
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fe6f08af1eb37fc0800000000000000
+      internalID: -3498243442363896076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_10
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 744
+        width: 63
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2971950f284cdf8e0800000000000000
+      internalID: -1657953021145311342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_11
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 806
+        width: 25
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251b1d7d2bd6bbaf0800000000000000
+      internalID: -379589128690224814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_12
+      rect:
+        serializedVersion: 2
+        x: 1049
+        y: 742
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148839511bbd4cac0800000000000000
+      internalID: -3835699428995135423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_13
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 430
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de9d19eeb494ad8b0800000000000000
+      internalID: -5126704635333977619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_14
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 448
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d80340a36f77140800000000000000
+      internalID: 4717509863732710678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_15
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 450
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bffc96b831c28c40800000000000000
+      internalID: 5513181343180980153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_16
+      rect:
+        serializedVersion: 2
+        x: 1019
+        y: 335
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d00897b48bb9a1960800000000000000
+      internalID: 7573536939219451917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_17
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 341
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0adf8e17a1fb2c4c0800000000000000
+      internalID: -4268639376492659296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_18
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 310
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94147006808c21b40800000000000000
+      internalID: 5409606040721768777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_19
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 304
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 774a55823fd0a2dc0800000000000000
+      internalID: -3663100008907561865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_20
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 309
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10733e8152fb86e40800000000000000
+      internalID: 5649975898588526337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_21
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 241
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ff27f6a4166e45b0800000000000000
+      internalID: -5382252265774567435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_22
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 79
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55fd6d29bbb689b0800000000000000
+      internalID: -5078165125808130723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_23
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 69
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a26308c0ea68b89d0800000000000000
+      internalID: -2770973063624247766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_24
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 65
+        width: 31
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50af30d79a4277b0800000000000000
+      internalID: -5228034201529376675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_25
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 79
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ab98c4b833a5cc0800000000000000
+      internalID: -3721605468690728434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_26
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 79
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11b11eda66f5f6840800000000000000
+      internalID: 5219495387754208017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_27
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 49
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 121f9edb248cb1f90800000000000000
+      internalID: -6981766608328199903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_28
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 37
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359ea8b2beaad1ae0800000000000000
+      internalID: -1576916367485245101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: redsmall2_29
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 23
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0381527950ef25190800000000000000
+      internalID: -7975032690155644880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      redsmall2_0: -8063913091058459390
+      redsmall2_1: -1667565038408143608
+      redsmall2_10: -1657953021145311342
+      redsmall2_11: -379589128690224814
+      redsmall2_12: -3835699428995135423
+      redsmall2_13: -5126704635333977619
+      redsmall2_14: 4717509863732710678
+      redsmall2_15: 5513181343180980153
+      redsmall2_16: 7573536939219451917
+      redsmall2_17: -4268639376492659296
+      redsmall2_18: 5409606040721768777
+      redsmall2_19: -3663100008907561865
+      redsmall2_2: 3426620773367485390
+      redsmall2_20: 5649975898588526337
+      redsmall2_21: -5382252265774567435
+      redsmall2_22: -5078165125808130723
+      redsmall2_23: -2770973063624247766
+      redsmall2_24: -5228034201529376675
+      redsmall2_25: -3721605468690728434
+      redsmall2_26: 5219495387754208017
+      redsmall2_27: -6981766608328199903
+      redsmall2_28: -1576916367485245101
+      redsmall2_29: -7975032690155644880
+      redsmall2_3: 6693214725324692842
+      redsmall2_4: 8761021502049945847
+      redsmall2_5: 5852166696017980900
+      redsmall2_6: -4970631103075733697
+      redsmall2_7: 8638113034657232609
+      redsmall2_8: -315860834554682852
+      redsmall2_9: -3498243442363896076
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

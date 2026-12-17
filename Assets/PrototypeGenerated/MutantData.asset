@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65b6e47db45231b4497e53cfd170515a, type: 3}
+  m_Name: MutantData
+  m_EditorClassIdentifier: Assembly-CSharp::ArcaneTowers.UnitData
+  displayName: Mutant
+  prefab: {fileID: 7018849903017850241, guid: 56ec0aaa97f1d9d41bd908bcc18e1bab, type: 3}
+  maxHP: 1200
+  damage: 120
+  attackCooldown: 2
+  attackRange: 0.4
+  detectionRadius: 2.2
+  canTarget: 4
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 8
+  layer: 0
+  moveSpeed: 0.45
+  bodyRadius: 0.55
+  spawnCount: 1
+  spawnSpread: 0.5

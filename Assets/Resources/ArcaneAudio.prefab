@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &77729248103944840
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4828334354911512666}
+  - component: {fileID: 132412746424487568}
+  m_Layer: 0
+  m_Name: ArcaneAudio
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4828334354911512666
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 77729248103944840}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &132412746424487568
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 77729248103944840}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75dabff0db200564595e1300dbbf9bce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ArcaneTowers.AudioManager
+  clips:
+  - {fileID: 8300000, guid: 9182de21e6f16604a89a52f3371f8a24, type: 3}
+  - {fileID: 8300000, guid: f39fcdda58ef00d4e98eb923767811f4, type: 3}
+  - {fileID: 8300000, guid: c2b7264821f291d4f80558a40732d709, type: 3}
+  - {fileID: 8300000, guid: ffb051a5cbf6ec040807f93acbaf0efd, type: 3}
+  - {fileID: 8300000, guid: 28a2358c6b50be1419931587df2bd16f, type: 3}
+  - {fileID: 8300000, guid: cee0adc04de076548bc360a691553db7, type: 3}
+  - {fileID: 8300000, guid: d3bd8468a51634e4898e6730c1192046, type: 3}
+  - {fileID: 8300000, guid: 0bab9cf36f51b6c4fafd50ae9d90f6c1, type: 3}
+  - {fileID: 8300000, guid: 44b04eeb497dc7b43b7c54ca7b03a6a3, type: 3}
+  - {fileID: 8300000, guid: 404cf29d07b2aab4e9ff4382e558febe, type: 3}
+  - {fileID: 8300000, guid: 07349284db34ce14a9a2f24f06ac5098, type: 3}
+  - {fileID: 8300000, guid: 33f0460900593634e8f23055d1885d20, type: 3}
+  - {fileID: 8300000, guid: 33d83e8ff0b04e54bacc85d663156f8c, type: 3}
+  - {fileID: 8300000, guid: 1560b7e1e3112f54dbaf54bab17a7240, type: 3}
+  - {fileID: 8300000, guid: 7240e439d2f22644b9b7001353c6eb23, type: 3}
+  - {fileID: 8300000, guid: d0bce51049fc55344b731f7fe82dba94, type: 3}
+  - {fileID: 8300000, guid: e2eeda6cdab81334ba66d03e502fa458, type: 3}
+  - {fileID: 8300000, guid: 3b2d5b4f71eadbd48a129cc7e0abf96e, type: 3}
+  - {fileID: 8300000, guid: 9c94aee9f6d209340a25b8c34835d613, type: 3}
+  - {fileID: 8300000, guid: 4b9d61d9be48aea43b1154b23c704c53, type: 3}
+  - {fileID: 8300000, guid: 012d799d4a5a1a242b7b4471fb30d885, type: 3}
+  - {fileID: 8300000, guid: 3cba63d1bc6d18844953d4e70cf35ce4, type: 3}

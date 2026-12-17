@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65b6e47db45231b4497e53cfd170515a, type: 3}
+  m_Name: DroneData
+  m_EditorClassIdentifier: Assembly-CSharp::ArcaneTowers.UnitData
+  displayName: Drone
+  prefab: {fileID: 1839406079264037356, guid: df4001e0937326b4e9a3d0deac3dc05f, type: 3}
+  maxHP: 350
+  damage: 40
+  attackCooldown: 1
+  attackRange: 1.6
+  detectionRadius: 2.8
+  canTarget: -1
+  projectilePrefab: {fileID: 850327271609912063, guid: c37edbc28fe52684c8ca7058f94c0381, type: 3}
+  projectileSpeed: 8
+  layer: 1
+  moveSpeed: 1.4
+  bodyRadius: 0.35
+  spawnCount: 1
+  spawnSpread: 0.5

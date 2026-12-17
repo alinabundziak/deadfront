@@ -1,0 +1,652 @@
+fileFormatVersion: 2
+guid: afdb41e53cb1e4640a31d5b27fae689e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7609204401524151279
+    second: bluesmall2_0
+  - first:
+      213: -5821041115148032103
+    second: bluesmall2_1
+  - first:
+      213: 4064637951303729953
+    second: bluesmall2_2
+  - first:
+      213: 853699813051406625
+    second: bluesmall2_3
+  - first:
+      213: -3993246013119762987
+    second: bluesmall2_4
+  - first:
+      213: 7258405846377546589
+    second: bluesmall2_5
+  - first:
+      213: 4412627953091375660
+    second: bluesmall2_6
+  - first:
+      213: 6652420656792912729
+    second: bluesmall2_7
+  - first:
+      213: 5376240340216297532
+    second: bluesmall2_8
+  - first:
+      213: -8973395772125126136
+    second: bluesmall2_9
+  - first:
+      213: -2636717760634449262
+    second: bluesmall2_10
+  - first:
+      213: -3001362883629275189
+    second: bluesmall2_11
+  - first:
+      213: -7872786718284799950
+    second: bluesmall2_12
+  - first:
+      213: 9199915247547771640
+    second: bluesmall2_13
+  - first:
+      213: -7128905936634275293
+    second: bluesmall2_14
+  - first:
+      213: -1517984485363360208
+    second: bluesmall2_15
+  - first:
+      213: 6939863679075479310
+    second: bluesmall2_16
+  - first:
+      213: -5566762799914591899
+    second: bluesmall2_17
+  - first:
+      213: 2913770631032477314
+    second: bluesmall2_18
+  - first:
+      213: -5497560216646343491
+    second: bluesmall2_19
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bluesmall2_0
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 1229
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c60df79eca66690800000000000000
+      internalID: -7609204401524151279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_1
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 1229
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99768ac62f1873fa0800000000000000
+      internalID: -5821041115148032103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1217
+        height: 1223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 123c70c6eae786830800000000000000
+      internalID: 4064637951303729953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_3
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1197
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1291fb5f473f8db00800000000000000
+      internalID: 853699813051406625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_4
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 1213
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd604f78e32598c0800000000000000
+      internalID: -3993246013119762987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_5
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1207
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d53c3fc19a90bb460800000000000000
+      internalID: 7258405846377546589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_6
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 773
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2278f58ebdcc3d30800000000000000
+      internalID: 4412627953091375660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_7
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 692
+        width: 182
+        height: 468
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953cc906755225c50800000000000000
+      internalID: 6652420656792912729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_8
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 690
+        width: 11
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38b7b9da1e3c9a40800000000000000
+      internalID: 5376240340216297532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_9
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 858
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8026d7d9618187380800000000000000
+      internalID: -8973395772125126136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_10
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 851
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2929b68aa2f786bd0800000000000000
+      internalID: -2636717760634449262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_11
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 618
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc72c37fb540956d0800000000000000
+      internalID: -3001362883629275189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_12
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 554
+        width: 46
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230a838013e3eb290800000000000000
+      internalID: -7872786718284799950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_13
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 499
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fae8c5ac2aacaf70800000000000000
+      internalID: 9199915247547771640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_14
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 481
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a9db932d9011d90800000000000000
+      internalID: -7128905936634275293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_15
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 384
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03edc5737290feae0800000000000000
+      internalID: -1517984485363360208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_16
+      rect:
+        serializedVersion: 2
+        x: 997
+        y: 393
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0fede44f395f4060800000000000000
+      internalID: 6939863679075479310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_17
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 211
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5695b3a3ab2eeb2b0800000000000000
+      internalID: -5566762799914591899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_18
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 208
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28618ab73facf6820800000000000000
+      internalID: 2913770631032477314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bluesmall2_19
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 170
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4a97b3c1eb4b3b0800000000000000
+      internalID: -5497560216646343491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      bluesmall2_0: -7609204401524151279
+      bluesmall2_1: -5821041115148032103
+      bluesmall2_10: -2636717760634449262
+      bluesmall2_11: -3001362883629275189
+      bluesmall2_12: -7872786718284799950
+      bluesmall2_13: 9199915247547771640
+      bluesmall2_14: -7128905936634275293
+      bluesmall2_15: -1517984485363360208
+      bluesmall2_16: 6939863679075479310
+      bluesmall2_17: -5566762799914591899
+      bluesmall2_18: 2913770631032477314
+      bluesmall2_19: -5497560216646343491
+      bluesmall2_2: 4064637951303729953
+      bluesmall2_3: 853699813051406625
+      bluesmall2_4: -3993246013119762987
+      bluesmall2_5: 7258405846377546589
+      bluesmall2_6: 4412627953091375660
+      bluesmall2_7: 6652420656792912729
+      bluesmall2_8: 5376240340216297532
+      bluesmall2_9: -8973395772125126136
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,370 @@
+fileFormatVersion: 2
+guid: 387a4856bcbf1d140b762b095deed73b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2220861164093444411
+    second: Warrior_Blue_WalkDown_0
+  - first:
+      213: 4565645069007272967
+    second: Warrior_Blue_WalkDown_1
+  - first:
+      213: 6300907755894544460
+    second: Warrior_Blue_WalkDown_2
+  - first:
+      213: -1107181067988603371
+    second: Warrior_Blue_WalkDown_3
+  - first:
+      213: 7720724631041499325
+    second: Warrior_Blue_WalkDown_4
+  - first:
+      213: 4924776288194107674
+    second: Warrior_Blue_WalkDown_5
+  - first:
+      213: -7905467350738960530
+    second: Warrior_Blue_WalkDown_6
+  - first:
+      213: -1903223822545760894
+    second: Warrior_Blue_WalkDown_7
+  - first:
+      213: 5618392983958118801
+    second: Warrior_Blue_WalkDown_8
+  - first:
+      213: 8701237811567134677
+    second: Warrior_Blue_WalkDown_9
+  - first:
+      213: 1348800958892675613
+    second: Warrior_Blue_WalkDown_10
+  - first:
+      213: 8019264310705590133
+    second: Warrior_Blue_WalkDown_11
+  - first:
+      213: -3268885787316207291
+    second: Warrior_Blue_WalkDown_12
+  - first:
+      213: 3207467572416142248
+    second: Warrior_Blue_WalkDown_13
+  - first:
+      213: -6447017449848761228
+    second: Warrior_Blue_WalkDown_14
+  - first:
+      213: -2756745323367634723
+    second: Warrior_Blue_WalkDown_15
+  - first:
+      213: 7363519605501166342
+    second: Warrior_Blue_WalkDown_16
+  - first:
+      213: -8070965467913765675
+    second: Warrior_Blue_WalkDown_17
+  - first:
+      213: -6864230644062968702
+    second: Warrior_Blue_WalkDown_18
+  - first:
+      213: -3785245419807109682
+    second: Warrior_Blue_WalkDown_19
+  - first:
+      213: -8528921905393425608
+    second: Warrior_Blue_WalkDown_20
+  - first:
+      213: -5085085475656487211
+    second: Warrior_Blue_WalkDown_21
+  - first:
+      213: 6785366891568853199
+    second: Warrior_Blue_WalkDown_22
+  - first:
+      213: -406864153899467684
+    second: Warrior_Blue_WalkDown_23
+  - first:
+      213: 4251463615736355762
+    second: Warrior_Blue_WalkDown_24
+  - first:
+      213: -4976263965564825335
+    second: Warrior_Blue_WalkDown_25
+  - first:
+      213: 2737049354161333237
+    second: Warrior_Blue_WalkDown_26
+  - first:
+      213: -974654018705137006
+    second: Warrior_Blue_WalkDown_27
+  - first:
+      213: -7388489418365600991
+    second: Warrior_Blue_WalkDown_28
+  - first:
+      213: -6954867628970812438
+    second: Warrior_Blue_WalkDown_29
+  - first:
+      213: -4359129129806499738
+    second: Warrior_Blue_WalkDown_30
+  - first:
+      213: 4894387324346262061
+    second: Warrior_Blue_WalkDown_31
+  - first:
+      213: -8068026486896590826
+    second: Warrior_Blue_WalkDown_32
+  - first:
+      213: 5969332020990803011
+    second: Warrior_Blue_WalkDown_33
+  - first:
+      213: 2402100813263590090
+    second: Warrior_Blue_WalkDown_34
+  - first:
+      213: 4927038023280945890
+    second: Warrior_Blue_WalkDown_35
+  - first:
+      213: -2776790653439259055
+    second: Warrior_Blue_WalkDown_36
+  - first:
+      213: -5163364275846889654
+    second: Warrior_Blue_WalkDown_37
+  - first:
+      213: 4205850657925236066
+    second: Warrior_Blue_WalkDown_38
+  - first:
+      213: -821268952945179707
+    second: Warrior_Blue_WalkDown_39
+  - first:
+      213: 3699576307950022599
+    second: Warrior_Blue_WalkDown_40
+  - first:
+      213: -5731675734763823457
+    second: Warrior_Blue_WalkDown_41
+  - first:
+      213: 4298124652771708494
+    second: Warrior_Blue_WalkDown_42
+  - first:
+      213: -7691087659311363260
+    second: Warrior_Blue_WalkDown_43
+  - first:
+      213: 5181978937085668160
+    second: Warrior_Blue_WalkDown_44
+  - first:
+      213: 5038913894030018997
+    second: Warrior_Blue_WalkDown_45
+  - first:
+      213: 7214386826155757802
+    second: Warrior_Blue_WalkDown_46
+  - first:
+      213: -443528554655757871
+    second: Warrior_Blue_WalkDown_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Warrior_Blue_WalkDown_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31104d467512de10800000000000000
+      internalID: 2220861164093444411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Blue_WalkDown_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c31bc100e6c5f30800000000000000
+      internalID: 4565645069007272967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Blue_WalkDown_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4819986832517750800000000000000
+      internalID: 6300907755894544460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Warrior_Blue_WalkDown_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51e608c4fa082a0f0800000000000000
+      internalID: -1107181067988603371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b9ba378468e605142bded41eb035894d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":543.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Warrior_Blue_WalkDown_0: 2220861164093444411
+      Warrior_Blue_WalkDown_1: 4565645069007272967
+      Warrior_Blue_WalkDown_2: 6300907755894544460
+      Warrior_Blue_WalkDown_3: -1107181067988603371
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

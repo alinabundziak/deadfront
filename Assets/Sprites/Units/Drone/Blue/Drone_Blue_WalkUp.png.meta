@@ -1,0 +1,355 @@
+fileFormatVersion: 2
+guid: e367639f2c8f9e947a98c9bf458cb7db
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6332522130950866541
+    second: Drone_Blue_WalkUp_0
+  - first:
+      213: 6543639543372705499
+    second: Drone_Blue_WalkUp_1
+  - first:
+      213: 3422323501699924220
+    second: Drone_Blue_WalkUp_2
+  - first:
+      213: 8187481849288999081
+    second: Drone_Blue_WalkUp_3
+  - first:
+      213: -7498509799568188557
+    second: Drone_Blue_WalkUp_4
+  - first:
+      213: -8714232421224068361
+    second: Drone_Blue_WalkUp_5
+  - first:
+      213: 7530559521010490974
+    second: Drone_Blue_WalkUp_6
+  - first:
+      213: -2878045027732726677
+    second: Drone_Blue_WalkUp_7
+  - first:
+      213: -2187335153459539878
+    second: Drone_Blue_WalkUp_8
+  - first:
+      213: -1869733109653249846
+    second: Drone_Blue_WalkUp_9
+  - first:
+      213: -6250459022114154677
+    second: Drone_Blue_WalkUp_10
+  - first:
+      213: 2140683605739401196
+    second: Drone_Blue_WalkUp_11
+  - first:
+      213: -5032606016164787494
+    second: Drone_Blue_WalkUp_12
+  - first:
+      213: 2916422243648008369
+    second: Drone_Blue_WalkUp_13
+  - first:
+      213: -8805848052396882011
+    second: Drone_Blue_WalkUp_14
+  - first:
+      213: -7548409497185045955
+    second: Drone_Blue_WalkUp_15
+  - first:
+      213: -7315312290424265212
+    second: Drone_Blue_WalkUp_16
+  - first:
+      213: -174705123495575499
+    second: Drone_Blue_WalkUp_17
+  - first:
+      213: 7253833329953715171
+    second: Drone_Blue_WalkUp_18
+  - first:
+      213: 399083373017384073
+    second: Drone_Blue_WalkUp_19
+  - first:
+      213: 3536045588902446611
+    second: Drone_Blue_WalkUp_20
+  - first:
+      213: 4974998542587618748
+    second: Drone_Blue_WalkUp_21
+  - first:
+      213: -3315393168008717493
+    second: Drone_Blue_WalkUp_22
+  - first:
+      213: 2449156465189343232
+    second: Drone_Blue_WalkUp_23
+  - first:
+      213: 1296003253903125115
+    second: Drone_Blue_WalkUp_24
+  - first:
+      213: -5509179071257944975
+    second: Drone_Blue_WalkUp_25
+  - first:
+      213: -8542332046193284174
+    second: Drone_Blue_WalkUp_26
+  - first:
+      213: 3135959178950507752
+    second: Drone_Blue_WalkUp_27
+  - first:
+      213: -3239349541244267456
+    second: Drone_Blue_WalkUp_28
+  - first:
+      213: -213932088263740252
+    second: Drone_Blue_WalkUp_29
+  - first:
+      213: -6201139229189669905
+    second: Drone_Blue_WalkUp_30
+  - first:
+      213: -8622779404159215373
+    second: Drone_Blue_WalkUp_31
+  - first:
+      213: -4786977544569037164
+    second: Drone_Blue_WalkUp_32
+  - first:
+      213: 7229246004738764800
+    second: Drone_Blue_WalkUp_33
+  - first:
+      213: -6489458888111218839
+    second: Drone_Blue_WalkUp_34
+  - first:
+      213: -2009237894026246928
+    second: Drone_Blue_WalkUp_35
+  - first:
+      213: 6777425133605944894
+    second: Drone_Blue_WalkUp_36
+  - first:
+      213: 1196417673474837941
+    second: Drone_Blue_WalkUp_37
+  - first:
+      213: -8376712182125368062
+    second: Drone_Blue_WalkUp_38
+  - first:
+      213: -7470474823150993885
+    second: Drone_Blue_WalkUp_39
+  - first:
+      213: 6739190703115991786
+    second: Drone_Blue_WalkUp_40
+  - first:
+      213: -4094864709892980760
+    second: Drone_Blue_WalkUp_41
+  - first:
+      213: 6404513335550515960
+    second: Drone_Blue_WalkUp_42
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Drone_Blue_WalkUp_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399bf5c4cac5e18a0800000000000000
+      internalID: -6332522130950866541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Blue_WalkUp_1
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdeede8be7dafca50800000000000000
+      internalID: 6543639543372705499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Blue_WalkUp_2
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf08b41b7198e7f20800000000000000
+      internalID: 3422323501699924220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drone_Blue_WalkUp_3
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 543
+        height: 724
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a044dfdc57cf9170800000000000000
+      internalID: 8187481849288999081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 6b28374e4c034f542bb7f0470bce5743
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":1.0},"gridSpriteSize":{"x":543.0,"y":724.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Drone_Blue_WalkUp_0: -6332522130950866541
+      Drone_Blue_WalkUp_1: 6543639543372705499
+      Drone_Blue_WalkUp_2: 3422323501699924220
+      Drone_Blue_WalkUp_3: 8187481849288999081
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
